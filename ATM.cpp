@@ -28,28 +28,6 @@ std::string readOptionalFilename(std::istringstream& input) {
   return "bank_data.txt";
 }
 }
-
-void ATM::printHelp() const {
-  std::cout
-      << "\nКоманды:\n"
-      << "  client_add <id> <name> — создать клиента\n"
-      << "  account_add <checking|savings> <account_id> <client_id> — открыть счёт\n"
-      << "  deposit <account_id> <amount> — пополнить счёт\n"
-      << "  withdraw <account_id> <amount> — снять деньги\n"
-      << "  transfer <from_id> <to_id> <amount> — перевести деньги\n"
-      << "  balance <account_id> — посмотреть баланс\n"
-      << "  clients — список клиентов\n"
-      << "  accounts — список счетов\n"
-      << "  history [account_id] — история операций\n"
-      << "  interest — начислить проценты\n"
-      << "  stats — общая статистика\n"
-      << "  save [filename] — сохранить данные\n"
-      << "  load [filename] — загрузить данные\n"
-      << "  help — показать справку\n"
-      << "  quit — выйти из программы\n\n"
-      << "Суммы вводятся в рублях. Например: 1250.50\n\n";
-}
-
 void ATM::printHistory(const std::string& accountId) const {
   std::vector<Transaction> selected;
 
