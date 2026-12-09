@@ -82,10 +82,7 @@ bool ATM::processCommand(const std::string& line) {
 
   if (!(input >> command)) return true;
 
-  if (command == "help") {
-    requireNoExtra(input);
-    printHelp();
-  } else if (command == "quit") {
+  if (command == "quit") {
     requireNoExtra(input);
     return false;
   } else if (command == "client_add") {
